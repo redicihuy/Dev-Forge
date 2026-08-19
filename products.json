@@ -1,0 +1,8 @@
+[
+  {"id":1,"name":"NARAVA Daily Tumbler","price":129000,"category":"Drinkware","image":"assets/images/tumbler.jpg","description":"Tumbler minimalis untuk menemani aktivitas harian."},
+  {"id":2,"name":"NARAVA Everyday Tote","price":89000,"category":"Bags","image":"assets/images/tote-bag.jpg","description":"Tote bag sederhana dengan ruang yang cukup untuk kebutuhan harian."},
+  {"id":3,"name":"NARAVA Essential Notebook","price":59000,"category":"Stationery","image":"assets/images/notebook.jpg","description":"Notebook minimalis untuk mencatat ide dan aktivitas sehari-hari."},
+  {"id":4,"name":"NARAVA Daily Pouch","price":69000,"category":"Accessories","image":"assets/images/pouch.jpg","description":"Pouch compact untuk menyimpan barang-barang kecil."},
+  {"id":5,"name":"NARAVA Desk Organizer","price":99000,"category":"Workspace","image":"assets/images/organizer.jpg","description":"Organizer sederhana untuk menjaga meja tetap rapi."},
+  {"id":6,"name":"NARAVA Travel Bottle","price":79000,"category":"Travel","image":"assets/images/bottle.jpg","description":"Botol praktis untuk menemani perjalanan dan aktivitas luar ruangan."}
+]

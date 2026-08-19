@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="NARAVA - Simple Goods, Better Living.">
+    <title>NARAVA | Simple Goods, Better Living.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Lewati ke konten utama</a>
+
+    <header class="site-header">
+        <nav class="navbar container" aria-label="Navigasi utama">
+            <a class="brand" href="#home" aria-label="NARAVA beranda" data-brand>NARAVA</a>
+            <button class="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="nav-links">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links" id="nav-links">
+                <a href="#home">Home</a>
+                <a href="#keunggulan">Keunggulan</a>
+                <a href="#produk">Produk</a>
+                <a href="#tentang">Tentang</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero section" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content reveal">
+                    <p class="eyebrow">EVERYDAY ESSENTIALS</p>
+                    <h1>Simple Products.<br>Better Everyday.</h1>
+                    <p class="hero-description">Produk fungsional dengan desain sederhana untuk menemani aktivitas sehari-hari.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#produk">Lihat Produk <span aria-hidden="true">↓</span></a>
+                        <a class="button button-secondary whatsapp-general" href="#kontak">Hubungi Kami</a>
+                    </div>
+                </div>
+                <div class="hero-visual reveal" aria-label="Koleksi produk lifestyle NARAVA">
+                    <div class="hero-shape"></div>
+                    <img src="assets/images/tumbler.jpg" alt="NARAVA Daily Tumbler" class="hero-product hero-tumbler">
+                    <img src="assets/images/notebook.jpg" alt="NARAVA Essential Notebook" class="hero-product hero-notebook">
+                    <div class="hero-note">Made for<br>everyday use.</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="values section" id="keunggulan">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <p class="eyebrow">THE NARAVA WAY</p>
+                    <h2>Designed for Everyday</h2>
+                    <p>NARAVA menghadirkan produk yang sederhana, fungsional, dan dibuat untuk digunakan setiap hari.</p>
+                </div>
+                <div class="value-grid">
+                    <article class="value-item reveal"><div class="value-icon" aria-hidden="true">◇</div><h3>Simple Design</h3><p>Desain minimalis yang mudah dipadukan dengan gaya sehari-hari.</p></article>
+                    <article class="value-item reveal"><div class="value-icon" aria-hidden="true">↗</div><h3>Functional</h3><p>Dibuat untuk memberikan fungsi yang benar-benar dibutuhkan.</p></article>
+                    <article class="value-item reveal"><div class="value-icon" aria-hidden="true">◌</div><h3>Quality Materials</h3><p>Mengutamakan material yang nyaman dan sesuai untuk penggunaan sehari-hari.</p></article>
+                    <article class="value-item reveal"><div class="value-icon" aria-hidden="true">◎</div><h3>Accessible Price</h3><p>Produk berkualitas dengan harga yang tetap masuk akal.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="about section" id="tentang">
+            <div class="container about-grid">
+                <div class="about-image reveal">
+                    <img src="assets/images/organizer.jpg" alt="NARAVA Desk Organizer pada meja kerja minimalis">
+                    <p class="image-caption">The beauty of keeping it simple.</p>
+                </div>
+                <div class="about-content reveal">
+                    <p class="eyebrow">OUR APPROACH</p>
+                    <h2>More Than Just Products</h2>
+                    <p>NARAVA percaya bahwa produk yang baik tidak harus rumit. Kami memilih desain yang sederhana, fungsi yang jelas, dan detail yang relevan untuk menciptakan produk yang dapat digunakan setiap hari.</p>
+                    <div class="stats" aria-label="Ringkasan NARAVA">
+                        <div><strong>6+</strong><span>Produk Pilihan</span></div>
+                        <div><strong>100%</strong><span>Everyday Essentials</span></div>
+                        <div><strong>Simple</strong><span>By Design</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="catalog section" id="produk">
+            <div class="container">
+                <div class="catalog-top reveal">
+                    <div class="section-heading">
+                        <p class="eyebrow">CURATED FOR YOU</p>
+                        <h2>Our Essentials</h2>
+                        <p>Temukan berbagai produk pilihan NARAVA untuk menemani aktivitas sehari-hari.</p>
+                    </div>
+                    <p class="product-count" id="product-count" aria-live="polite"></p>
+                </div>
+                <div class="catalog-controls reveal" aria-label="Cari dan filter produk">
+                    <div class="search-field"><label for="search-input">Cari produk</label><input id="search-input" type="search" placeholder="Cari produk..."></div>
+                    <div class="select-field"><label for="category-filter">Kategori</label><select id="category-filter"><option value="all">Semua</option><option value="Drinkware">Drinkware</option><option value="Bags">Bags</option><option value="Stationery">Stationery</option><option value="Accessories">Accessories</option><option value="Workspace">Workspace</option><option value="Travel">Travel</option></select></div>
+                    <div class="select-field"><label for="sort-filter">Urutkan</label><select id="sort-filter"><option value="default">Default</option><option value="price-asc">Harga Terendah</option><option value="price-desc">Harga Tertinggi</option><option value="name-asc">Nama A-Z</option></select></div>
+                </div>
+                <div class="product-grid" id="product-grid" aria-live="polite"></div>
+                <p class="catalog-message" id="catalog-message" role="status" hidden></p>
+            </div>
+        </section>
+
+        <section class="cta section" id="kontak">
+            <div class="container cta-inner reveal">
+                <div><p class="eyebrow">MAKE IT YOURS</p><h2>Find Your Everyday Essential.</h2><p>Temukan produk sederhana yang sesuai dengan kebutuhan sehari-hari Anda.</p></div>
+                <div class="cta-actions"><a class="button button-light whatsapp-general" href="#">Chat with NARAVA</a><a class="button button-outline-light instagram-link" href="#" target="_blank" rel="noopener">Instagram <span aria-hidden="true">↗</span></a></div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a class="brand" href="#home" data-brand>NARAVA</a><p class="footer-tagline"></p></div>
+            <div><h2>Navigate</h2><a href="#home">Home</a><a href="#produk">Produk</a><a href="#tentang">Tentang</a><a href="#kontak">Kontak</a></div>
+            <div><h2>Contact</h2><a class="footer-whatsapp whatsapp-general" href="#">WhatsApp<br><span>+62 896-1675-2187</span></a><a class="footer-instagram instagram-link" href="#" target="_blank" rel="noopener">Instagram<br><span>@redynsy</span></a></div>
+        </div>
+        <div class="container footer-bottom"><span>© 2026 NARAVA. All rights reserved.</span><span>Simple Goods, Better Living.</span></div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
